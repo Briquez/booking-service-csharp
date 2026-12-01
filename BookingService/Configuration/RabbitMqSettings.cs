@@ -10,7 +10,8 @@ public class RabbitMqSettings
     /// <summary>Имя входящей очереди сервиса</summary>
     public string InputQueue { get; set; } = "booking-service";
 
-    /// <summary>Direct exchange для DLQ</summary>
+    /// <summary>Direct exchange для 
+    /// </summary>
     public string DirectExchange { get; set; } = "booking-service-direct";
 
     /// <summary>Topic exchange для публикации/подписки (должен совпадать с Catalog Service)</summary>
